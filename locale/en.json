@@ -1,0 +1,1 @@
+{"meta":{"title":"Context Preinject","description":"Off by default. Configure example dialogues by provider, model and agent preset. Examples consume context on ordinary requests but are not appended to session history."}}

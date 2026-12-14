@@ -1,0 +1,3 @@
+- insert:
+    - id: dsh-context-preinject
+      name: '@local/dsh-context-preinject'
